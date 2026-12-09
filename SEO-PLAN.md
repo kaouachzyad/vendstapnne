@@ -13,12 +13,14 @@ Ce fichier pilote l'ajout automatique d'une page SEO par jour. Il est lu et mis 
 7. **Maillage** : chaque nouvelle page renvoie vers 2 à 4 pages existantes pertinentes (section « À lire aussi »), et au moins une page existante pertinente reçoit un lien vers la nouvelle (dans le texte ou dans « Autres situations »). Ajouter la page au hub `/guides/` (le créer au premier passage s'il n'existe pas, et l'ajouter au pied de page de toutes les pages).
 8. **Fichiers à mettre à jour** : `sitemap.xml` (nouvelle URL + lastmod du jour, et lastmod des pages modifiées), le journal ci-dessous, la case de la file d'attente.
 9. **Vérification avant push** : HTML valide (balises fermées), JSON-LD qui se parse, tous les liens internes pointent vers un dossier existant, aucune phrase dupliquée avec une autre page. Puis commit en français (« SEO : page … ») et push sur `main`.
-10. Si une page existante peut être enrichie utilement (nouvelle question de FAQ, section manquante), c'est permis en plus, sans changer son sujet.
+10. **Toujours renvoyer vers nous, jamais vers un autre garage** : ne jamais conseiller au lecteur de demander à un garage, de faire un diagnostic ailleurs ou d'entamer des démarches de prise en charge. Pour vérifier un moteur, un modèle ou la valeur de la voiture : « envoyez-nous votre immatriculation » / « appelez-nous au 07 58 02 05 99 ».
+11. **Pages moteur ou panne liée à des modèles** : lister TOUS les modèles concernés, avec les années de production entre parenthèses, par exemple « Clio 4 (2013–2018) », groupés par marque avec les puissances, suivis d'une petite note `<p class="note">` précisant que les années sont indicatives (ajouter `.note{font-size:14px;opacity:.75}` à `assets/style.css` s'il manque et incrémenter `?v=` du style sur toutes les pages). Vérifier les années par recherche web.
+12. Si une page existante peut être enrichie utilement (nouvelle question de FAQ, section manquante), c'est permis en plus, sans changer son sujet.
 
 ## File d'attente (dans l'ordre)
 
 ### Moteurs connus pour casser
-- [ ] `/1-2-tce-panne/` — 1.2 TCe Renault/Dacia/Nissan : consommation d'huile, casse moteur
+- [ ] `/1-2-tce-panne/` — 1.2 TCe Renault/Dacia/Nissan : consommation d'huile, casse moteur. **Contenu déjà validé par le client** dans `brouillons/1-2-tce-panne-contenu-valide.html` : l'utiliser tel quel comme contenu de la section, et y ajouter head, JSON-LD (Service, BreadcrumbList Accueil › Moteur HS › 1.2 TCe, FAQPage), en-tête et pied de page du gabarit. Cette page sert aussi de modèle de ton et de structure pour les suivantes.
 - [ ] `/1-2-puretech-courroie/` — 1.2 PureTech Peugeot/Citroën/DS/Opel : courroie de distribution qui se désagrège
 - [ ] `/1-6-hdi-turbo-injecteurs/` — 1.6 HDi : turbo, joints d'injecteurs, calamine
 - [ ] `/1-5-dci-coussinets/` — 1.5 dCi : coussinets de bielle, injecteurs
