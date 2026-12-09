@@ -1,0 +1,63 @@
+# Plan SEO quotidien — vendstapanne.fr
+
+Ce fichier pilote l'ajout automatique d'une page SEO par jour. Il est lu et mis à jour à chaque passage.
+
+## Règles (à respecter à chaque page)
+
+1. **Une seule nouvelle page par jour**, prise dans la file d'attente ci-dessous (la première non faite). Si un sujet s'avère trop proche d'une page existante, le marquer « fusionné / abandonné » avec la raison, et prendre le suivant.
+2. **Aucune redondance** : avant d'écrire, relire les titres, H1 et H2 de toutes les pages existantes. Chaque page vise une intention de recherche différente (un mot-clé principal unique). Ne jamais recopier un paragraphe d'une autre page ; seule la section « Comment se passe la vente » et le bandeau d'appel peuvent être repris.
+3. **Pas de pages-portes** : interdit de créer des pages qui ne changent que le nom d'une ville ou d'un modèle. Une page doit apporter de l'information réelle et utile (symptômes, causes, coût de réparation indicatif en fourchette prudente, conseils, démarches).
+4. **Exactitude** : pas d'avis clients inventés, pas de chiffres présentés comme certains, pas de prix de rachat promis. Les coûts de réparation sont donnés en fourchettes indicatives avec « environ » / « selon le garage ». Ne rien affirmer sur un moteur ou un modèle sans en être sûr.
+5. **Ton et promesses** : vouvoiement. Promesses du service uniquement : offre dans l'heure, virement instantané dès acceptation, enlèvement sous 48 h selon les disponibilités, partout en France. Téléphone 07 58 02 05 99, du lundi au samedi de 9 h à 20 h. Société CHECK MY CAR. Ne pas toucher aux mentions légales.
+6. **Gabarit** : copier la structure de `moteur-hs/index.html` (head complet, balises title ≤ 60 caractères, meta description ≤ 160, canonical, og:*, JSON-LD Service + BreadcrumbList + FAQPage, en-tête, fil d'Ariane, bouton vers `/#estimation`, FAQ en `<details>`, bandeau final, pied de page identique). Page d'environ 700 à 1 200 mots.
+7. **Maillage** : chaque nouvelle page renvoie vers 2 à 4 pages existantes pertinentes (section « À lire aussi »), et au moins une page existante pertinente reçoit un lien vers la nouvelle (dans le texte ou dans « Autres situations »). Ajouter la page au hub `/guides/` (le créer au premier passage s'il n'existe pas, et l'ajouter au pied de page de toutes les pages).
+8. **Fichiers à mettre à jour** : `sitemap.xml` (nouvelle URL + lastmod du jour, et lastmod des pages modifiées), le journal ci-dessous, la case de la file d'attente.
+9. **Vérification avant push** : HTML valide (balises fermées), JSON-LD qui se parse, tous les liens internes pointent vers un dossier existant, aucune phrase dupliquée avec une autre page. Puis commit en français (« SEO : page … ») et push sur `main`.
+10. Si une page existante peut être enrichie utilement (nouvelle question de FAQ, section manquante), c'est permis en plus, sans changer son sujet.
+
+## File d'attente (dans l'ordre)
+
+### Moteurs connus pour casser
+- [ ] `/1-2-tce-panne/` — 1.2 TCe Renault/Dacia/Nissan : consommation d'huile, casse moteur
+- [ ] `/1-2-puretech-courroie/` — 1.2 PureTech Peugeot/Citroën/DS/Opel : courroie de distribution qui se désagrège
+- [ ] `/1-6-hdi-turbo-injecteurs/` — 1.6 HDi : turbo, joints d'injecteurs, calamine
+- [ ] `/1-5-dci-coussinets/` — 1.5 dCi : coussinets de bielle, injecteurs
+- [ ] `/1-4-tsi-chaine-distribution/` — 1.4 TSI / 1.2 TSI VW : chaîne de distribution
+- [ ] `/1-6-thp-panne/` — 1.6 THP (Prince) : chaîne, consommation d'huile
+- [ ] `/2-0-tdi-panne/` — 2.0 TDI : pompe à huile, injecteurs, FAP
+- [ ] `/1-0-ecoboost-panne/` — 1.0 EcoBoost Ford : surchauffe, courroie humide
+
+### Pannes et symptômes
+- [ ] `/joint-de-culasse/` — joint de culasse HS : symptômes, coût, vendre ou réparer
+- [ ] `/courroie-de-distribution-cassee/` — distribution cassée : conséquences, coût
+- [ ] `/turbo-hs/` — turbo HS : symptômes, coût de remplacement
+- [ ] `/fap-bouche/` — filtre à particules bouché
+- [ ] `/adblue-panne/` — panne AdBlue / démarrage impossible (BlueHDi, etc.)
+- [ ] `/embrayage-hs/` — embrayage ou volant moteur bimasse HS
+- [ ] `/boite-automatique-hs/` — boîte auto / robotisée HS (DSG, EDC, EAT6, BVA)
+- [ ] `/voiture-fume-blanc/` — fumée blanche à l'échappement
+- [ ] `/voiture-ne-demarre-plus/` — voiture qui ne démarre plus
+- [ ] `/voiture-surchauffe/` — surchauffe moteur
+
+### Situations
+- [ ] `/voiture-inondee/` — voiture inondée ou noyée
+- [ ] `/contre-visite-controle-technique/` — contre-visite ou défaillance critique au CT
+- [ ] `/vendre-voiture-zfe-crit-air/` — vendre une voiture interdite en ZFE (Crit'Air 3, 4, 5)
+- [ ] `/vendre-vieille-voiture/` — vendre une voiture de plus de 15 ans
+- [ ] `/voiture-gros-kilometrage/` — vendre une voiture à gros kilométrage
+- [ ] `/voiture-hybride-electrique-panne/` — hybride ou électrique en panne (batterie)
+- [ ] `/voiture-utilitaire-hs/` — utilitaire en panne (moins de 3,5 t)
+
+### Guides pratiques
+- [ ] `/papiers-vendre-voiture/` — documents pour vendre une voiture en panne (cession, non-gage, carte grise)
+- [ ] `/combien-vaut-voiture-en-panne/` — ce qui fait le prix d'une voiture en panne
+- [ ] `/reparer-ou-vendre/` — réparer ou vendre : comment décider
+- [ ] `/vendre-voiture-en-panne-particulier/` — vendre à un particulier vs à un racheteur
+- [ ] `/epaviste-ou-rachat/` — épaviste ou rachat : quelle différence
+
+(Quand la file est vide : proposer 10 nouveaux sujets non redondants à la fin de ce fichier, en partant des recherches réelles visibles dans Search Console si disponible, puis continuer.)
+
+## Journal
+
+| Date | Page | Liens ajoutés depuis |
+|------|------|----------------------|
