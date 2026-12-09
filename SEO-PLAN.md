@@ -63,3 +63,18 @@ Ce fichier pilote l'ajout automatique d'une page SEO par jour. Il est lu et mis 
 
 | Date | Page | Liens ajoutés depuis |
 |------|------|----------------------|
+
+## Rapports du contrôle qualité
+
+Le contrôleur ajoute ici une ligne par jour (date, page, verdict OK / À corriger, points en échec, corrections faites). Garder les 30 derniers jours ; au-delà, résumer les plus anciens en une ligne par mois.
+
+| Date | Page | Verdict | Points en échec | Corrigé par le contrôleur |
+|------|------|---------|-----------------|---------------------------|
+
+## Leçons apprises
+
+Erreurs déjà commises et à ne plus refaire, et préférences du propriétaire découvertes au fil des jours. Le rédacteur lit cette section AVANT d'écrire et la respecte comme les règles ci-dessus. Le contrôleur y ajoute une leçon dès qu'une même erreur pourrait se reproduire (une ligne courte, datée). Ne jamais supprimer une leçon sans demande du propriétaire.
+
+- 2026-12-09 : ne jamais conseiller de demander à un autre garage ou de faire des démarches de prise en charge : toujours renvoyer vers nous (immatriculation / 07 58 02 05 99).
+- 2026-12-09 : listes de modèles : une ligne par marque ; dans chaque marque, regrouper les modèles qui ont les mêmes années, date écrite une seule fois entre parenthèses. Ne jamais mélanger les marques.
+- 2026-12-09 : vérifier qu'aucune génération d'un modèle n'est oubliée (ex. Mégane 4 et Scénic 4 avaient été oubliés pour le 1.2 TCe).
