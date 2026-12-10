@@ -71,6 +71,7 @@ Le contrôleur ajoute ici une ligne par jour (date, page, verdict OK / À corrig
 
 | Date | Page | Verdict | Points en échec | Corrigé par le contrôleur |
 |------|------|---------|-----------------|---------------------------|
+| 2026-12-10 | `/1-2-tce-panne/` (+ hub `/guides/`) | OK | Page conforme : DA identique au gabarit, contenu identique au brouillon validé, title 57 / description 151, JSON-LD valides, sitemap + hub OK, aucun lien cassé, déploiement Pages réussi. Hors page du jour : `/mentions-legales/` encore en `style.css?v=5` (non modifié, décision propriétaire) ; meta descriptions > 160 sur 6 pages anciennes (accueil, moteur-hs, boîte, sans CT, accidentée, non roulante) et title accueil 61 car. | Accueil : retrait d’une fausse question FAQ dans le JSON-LD (`'+d.faq[j][0]+'`, reliquat de modèle JS présent depuis le 05/11) |
 
 ## Leçons apprises
 
@@ -79,3 +80,4 @@ Erreurs déjà commises et à ne plus refaire, et préférences du propriétaire
 - 2026-12-09 : ne jamais conseiller de demander à un autre garage ou de faire des démarches de prise en charge : toujours renvoyer vers nous (immatriculation / 07 58 02 05 99).
 - 2026-12-09 : listes de modèles : une ligne par marque ; dans chaque marque, regrouper les modèles qui ont les mêmes années, date écrite une seule fois entre parenthèses. Ne jamais mélanger les marques.
 - 2026-12-09 : vérifier qu'aucune génération d'un modèle n'est oubliée (ex. Mégane 4 et Scénic 4 avaient été oubliés pour le 1.2 TCe).
+- 2026-12-10 : quand le `?v=` du style est incrémenté, `/mentions-legales/` reste à l’ancienne version (on n’y touche pas) : le signaler, ne pas le modifier. Et chaque JSON-LD FAQ doit reprendre exactement les questions visibles de la page, jamais un reste de modèle (`'+d.faq…+'`).
