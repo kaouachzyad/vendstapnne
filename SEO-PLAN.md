@@ -20,7 +20,7 @@ Ce fichier pilote l'ajout automatique d'une page SEO par jour. Il est lu et mis 
 ## File d'attente (dans l'ordre)
 
 ### Moteurs connus pour casser
-- [ ] `/1-2-tce-panne/` — 1.2 TCe Renault/Dacia/Nissan : consommation d'huile, casse moteur. **Contenu déjà validé par le client** dans `brouillons/1-2-tce-panne-contenu-valide.html` : l'utiliser tel quel comme contenu de la section, et y ajouter head, JSON-LD (Service, BreadcrumbList Accueil › Moteur HS › 1.2 TCe, FAQPage), en-tête et pied de page du gabarit. Cette page sert aussi de modèle de ton et de structure pour les suivantes.
+- [x] `/1-2-tce-panne/` — 1.2 TCe Renault/Dacia/Nissan : consommation d'huile, casse moteur. **Contenu déjà validé par le client** dans `brouillons/1-2-tce-panne-contenu-valide.html` : l'utiliser tel quel comme contenu de la section, et y ajouter head, JSON-LD (Service, BreadcrumbList Accueil › Moteur HS › 1.2 TCe, FAQPage), en-tête et pied de page du gabarit. Cette page sert aussi de modèle de ton et de structure pour les suivantes.
 - [ ] `/1-2-puretech-courroie/` — 1.2 PureTech Peugeot/Citroën/DS/Opel : courroie de distribution qui se désagrège
 - [ ] `/1-6-hdi-turbo-injecteurs/` — 1.6 HDi : turbo, joints d'injecteurs, calamine
 - [ ] `/1-5-dci-coussinets/` — 1.5 dCi : coussinets de bielle, injecteurs
@@ -63,6 +63,7 @@ Ce fichier pilote l'ajout automatique d'une page SEO par jour. Il est lu et mis 
 
 | Date | Page | Liens ajoutés depuis |
 |------|------|----------------------|
+| 2026-12-10 | `/1-2-tce-panne/` (contenu validé du brouillon) + création du hub `/guides/`, lien « Guides » ajouté au pied de page (sauf mentions légales, laissées intactes), `.note` ajouté au style (?v=6) | `/moteur-hs/` (dans le texte), `/guides/` |
 
 ## Rapports du contrôle qualité
 

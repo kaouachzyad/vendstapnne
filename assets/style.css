@@ -193,3 +193,4 @@ header .call{white-space:nowrap}
 .sendst.wait{background:var(--tint);color:var(--muted)}
 .sendst.good{background:#E7F6EC;color:#146C3A}
 .sendst.bad{background:#FEF3F2;color:#B42318}
+.note{font-size:14px;opacity:.75}
