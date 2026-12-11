@@ -21,7 +21,7 @@ Ce fichier pilote l'ajout automatique d'une page SEO par jour. Il est lu et mis 
 
 ### Moteurs connus pour casser
 - [x] `/1-2-tce-panne/` — 1.2 TCe Renault/Dacia/Nissan : consommation d'huile, casse moteur. **Contenu déjà validé par le client** dans `brouillons/1-2-tce-panne-contenu-valide.html` : l'utiliser tel quel comme contenu de la section, et y ajouter head, JSON-LD (Service, BreadcrumbList Accueil › Moteur HS › 1.2 TCe, FAQPage), en-tête et pied de page du gabarit. Cette page sert aussi de modèle de ton et de structure pour les suivantes.
-- [ ] `/1-2-puretech-courroie/` — 1.2 PureTech Peugeot/Citroën/DS/Opel : courroie de distribution qui se désagrège
+- [x] `/1-2-puretech-courroie/` — 1.2 PureTech Peugeot/Citroën/DS/Opel : courroie de distribution qui se désagrège
 - [ ] `/1-6-hdi-turbo-injecteurs/` — 1.6 HDi : turbo, joints d'injecteurs, calamine
 - [ ] `/1-5-dci-coussinets/` — 1.5 dCi : coussinets de bielle, injecteurs
 - [ ] `/1-4-tsi-chaine-distribution/` — 1.4 TSI / 1.2 TSI VW : chaîne de distribution
@@ -64,6 +64,7 @@ Ce fichier pilote l'ajout automatique d'une page SEO par jour. Il est lu et mis 
 | Date | Page | Liens ajoutés depuis |
 |------|------|----------------------|
 | 2026-12-10 | `/1-2-tce-panne/` (contenu validé du brouillon) + création du hub `/guides/`, lien « Guides » ajouté au pied de page (sauf mentions légales, laissées intactes), `.note` ajouté au style (?v=6) | `/moteur-hs/` (dans le texte), `/guides/` |
+| 2026-12-11 | `/1-2-puretech-courroie/` (mot-clé : « 1.2 PureTech courroie ») — liste des modèles d’après L’argus (production avril 2014 – juin 2022), une ligne par marque, années regroupées, note `.note` | `/moteur-hs/` (dans le texte), `/1-2-tce-panne/` (À lire aussi), `/guides/` |
 
 ## Rapports du contrôle qualité
 
