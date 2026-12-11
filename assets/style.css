@@ -98,6 +98,7 @@ section.block h2{font-size:clamp(1.7rem,3.4vw,2.35rem);margin-bottom:8px}
 .cases svg{width:30px;height:30px;stroke:var(--green);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .cases span{font-weight:600;font-size:1rem;line-height:1.3}
 .cases em{font-style:normal;color:var(--green);font-size:.85rem;font-weight:600;margin-top:auto}
+.cases.gd{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
 
 .why{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
 .why div h3{font-size:1.12rem;padding-top:16px;border-top:2px solid var(--green);margin-bottom:8px}
