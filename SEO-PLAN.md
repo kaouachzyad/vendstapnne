@@ -23,7 +23,7 @@ Ce fichier pilote l'ajout automatique d'une page SEO par jour. Il est lu et mis 
 - [x] `/1-2-tce-panne/` — 1.2 TCe Renault/Dacia/Nissan : consommation d'huile, casse moteur. **Contenu déjà validé par le client** dans `brouillons/1-2-tce-panne-contenu-valide.html` : l'utiliser tel quel comme contenu de la section, et y ajouter head, JSON-LD (Service, BreadcrumbList Accueil › Moteur HS › 1.2 TCe, FAQPage), en-tête et pied de page du gabarit. Cette page sert aussi de modèle de ton et de structure pour les suivantes.
 - [x] `/1-2-puretech-courroie/` — 1.2 PureTech Peugeot/Citroën/DS/Opel : courroie de distribution qui se désagrège
 - [x] `/1-6-hdi-turbo-injecteurs/` — 1.6 HDi : turbo, joints d'injecteurs, calamine
-- [ ] `/1-5-dci-coussinets/` — 1.5 dCi : coussinets de bielle, injecteurs
+- [x] `/1-5-dci-coussinets/` — 1.5 dCi : coussinets de bielle, injecteurs
 - [ ] `/1-4-tsi-chaine-distribution/` — 1.4 TSI / 1.2 TSI VW : chaîne de distribution
 - [ ] `/1-6-thp-panne/` — 1.6 THP (Prince) : chaîne, consommation d'huile
 - [ ] `/2-0-tdi-panne/` — 2.0 TDI : pompe à huile, injecteurs, FAP
@@ -66,6 +66,7 @@ Ce fichier pilote l'ajout automatique d'une page SEO par jour. Il est lu et mis 
 | 2026-12-10 | `/1-2-tce-panne/` (contenu validé du brouillon) + création du hub `/guides/`, lien « Guides » ajouté au pied de page (sauf mentions légales, laissées intactes), `.note` ajouté au style (?v=6) | `/moteur-hs/` (dans le texte), `/guides/` |
 | 2026-12-11 | `/1-2-puretech-courroie/` (mot-clé : « 1.2 PureTech courroie ») — liste des modèles d’après L’argus (production avril 2014 – juin 2022), une ligne par marque, années regroupées, note `.note` | `/moteur-hs/` (dans le texte), `/1-2-tce-panne/` (À lire aussi), `/guides/` |
 | 2026-12-12 | `/1-6-hdi-turbo-injecteurs/` (mot-clé : « 1.6 HDi turbo ») — modèles 8 soupapes 92/112 ch et e-HDi 115 ch, à partir de 2012 uniquement (demande du propriétaire le 13/12, d’abord 2010 puis 2012 ; liste 16 soupapes 2004–2010 retirée), Peugeot / Citroën / DS sur une ligne chacun, années regroupées, fin indicative 2015 (BlueHDi), note `.note` ; accueil « Nos guides » mis à jour | `/moteur-hs/` (dans le texte), `/guides/`, accueil (Nos guides) |
+| 2026-12-13 | `/1-5-dci-coussinets/` (mot-clé : « 1.5 dCi coussinets ») — modèles à partir de 2012 uniquement, Renault / Dacia / Nissan / Mercedes sur une ligne chacun, années regroupées, jumeaux inclus (Kangoo ↔ Citan, Kadjar ↔ Qashqai, Logan ↔ Sandero, Lodgy ↔ Dokker, Clio 4 ↔ Captur), fin de commercialisation non certaine écrite « à partir de » ; Blue dCi d’après L’argus (production 09/2018–10/2021), coûts en fourchettes prudentes ; accueil « Nos guides » mis à jour (4 guides) | `/moteur-hs/` (dans le texte), `/1-2-tce-panne/` (dans le texte), `/1-6-hdi-turbo-injecteurs/` (À lire aussi), `/guides/`, accueil (Nos guides) |
 
 ## Rapports du contrôle qualité
 
