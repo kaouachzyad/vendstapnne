@@ -65,7 +65,7 @@ Ce fichier pilote l'ajout automatique d'une page SEO par jour. Il est lu et mis 
 |------|------|----------------------|
 | 2026-12-10 | `/1-2-tce-panne/` (contenu validé du brouillon) + création du hub `/guides/`, lien « Guides » ajouté au pied de page (sauf mentions légales, laissées intactes), `.note` ajouté au style (?v=6) | `/moteur-hs/` (dans le texte), `/guides/` |
 | 2026-12-11 | `/1-2-puretech-courroie/` (mot-clé : « 1.2 PureTech courroie ») — liste des modèles d’après L’argus (production avril 2014 – juin 2022), une ligne par marque, années regroupées, note `.note` | `/moteur-hs/` (dans le texte), `/1-2-tce-panne/` (À lire aussi), `/guides/` |
-| 2026-12-12 | `/1-6-hdi-turbo-injecteurs/` (mot-clé : « 1.6 HDi turbo ») — modèles 8 soupapes 92/112 ch et e-HDi 115 ch, à partir de 2010 uniquement (demande du propriétaire le 13/12, liste 16 soupapes 2004–2010 retirée), Peugeot / Citroën / DS sur une ligne chacun, années regroupées, fin indicative 2015 (BlueHDi), note `.note` ; accueil « Nos guides » mis à jour | `/moteur-hs/` (dans le texte), `/guides/`, accueil (Nos guides) |
+| 2026-12-12 | `/1-6-hdi-turbo-injecteurs/` (mot-clé : « 1.6 HDi turbo ») — modèles 8 soupapes 92/112 ch et e-HDi 115 ch, à partir de 2012 uniquement (demande du propriétaire le 13/12, d’abord 2010 puis 2012 ; liste 16 soupapes 2004–2010 retirée), Peugeot / Citroën / DS sur une ligne chacun, années regroupées, fin indicative 2015 (BlueHDi), note `.note` ; accueil « Nos guides » mis à jour | `/moteur-hs/` (dans le texte), `/guides/`, accueil (Nos guides) |
 
 ## Rapports du contrôle qualité
 
