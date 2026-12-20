@@ -105,6 +105,7 @@ Erreurs déjà commises et à ne plus refaire, et préférences du propriétaire
 - 2026-12-13 (décision du propriétaire) : listes de modèles limitées aux modèles à partir de 2012. Le rédacteur ne cite rien d’antérieur ; le contrôleur signale tout modèle ou toute année avant 2012, et ne signale pas un modèle d’avant 2012 absent.
 - 2026-12-13 : vérifier aussi les générations suivantes d’un modèle cité qui gardent le même moteur, et le monospace / break dérivé d’une berline citée (ex. Mégane 4 ↔ Scénic 4 en 1.5 dCi ; Mercedes Classe A W176 180 CDI → W177 A 180 d 1.5 dès 2018) ; une date de fin (« 2012–2018 ») ne doit pas exclure à tort la génération suivante.
 - 2026-12-16 : avant de publier une liste, vérifier aussi les utilitaires très répandus qui ont le même moteur (ex. 2.0 TDI : Transporter, Caddy) et les coupés / Sportback dérivés d’une berline citée (ex. Audi A4 ↔ A5).
+- 2026-12-20 (décision du propriétaire) : VendsTaPanne ne doit être relié à aucun autre site ou marque du propriétaire : aucun lien, aucune mention, sur aucune page. En cas de doute sur un lien externe, ne pas le mettre et le signaler.
 
 ## Suivi de l'indexation Google
 
