@@ -105,3 +105,28 @@ Erreurs déjà commises et à ne plus refaire, et préférences du propriétaire
 - 2026-12-13 (décision du propriétaire) : listes de modèles limitées aux modèles à partir de 2012. Le rédacteur ne cite rien d’antérieur ; le contrôleur signale tout modèle ou toute année avant 2012, et ne signale pas un modèle d’avant 2012 absent.
 - 2026-12-13 : vérifier aussi les générations suivantes d’un modèle cité qui gardent le même moteur, et le monospace / break dérivé d’une berline citée (ex. Mégane 4 ↔ Scénic 4 en 1.5 dCi ; Mercedes Classe A W176 180 CDI → W177 A 180 d 1.5 dès 2018) ; une date de fin (« 2012–2018 ») ne doit pas exclure à tort la génération suivante.
 - 2026-12-16 : avant de publier une liste, vérifier aussi les utilitaires très répandus qui ont le même moteur (ex. 2.0 TDI : Transporter, Caddy) et les coupés / Sportback dérivés d’une berline citée (ex. Audi A4 ↔ A5).
+
+## Suivi de l'indexation Google
+
+Tenu par l'agent d'indexation (Search Console, navigateur intégré). **3 demandes maximum par jour, jamais deux fois la même page** (décision du propriétaire du 20/12/2026 : aller doucement). Les autres agents ne modifient pas cette section. Sitemap renvoyé le 20/12/2026 (20 URL ; dernière lecture par Google avant l'envoi : 09/12/2026).
+
+| Page | État constaté | Demande envoyée le | Indexée (constaté le) |
+|------|---------------|--------------------|-----------------------|
+| `/1-2-tce-panne/` | Détectée, non indexée | 2026-12-20 | |
+| `/1-2-puretech-courroie/` | Inconnue de Google | 2026-12-20 | |
+| `/1-5-dci-coussinets/` | Détectée, non indexée | 2026-12-20 | |
+| `/1-6-hdi-turbo-injecteurs/` | à vérifier | | |
+| `/1-4-tsi-chaine-distribution/` | à vérifier | | |
+| `/1-6-thp-panne/` | à vérifier | | |
+| `/2-0-tdi-panne/` | à vérifier | | |
+| `/1-0-ecoboost-panne/` | à vérifier | | |
+| `/joint-de-culasse/` | à vérifier | | |
+| `/courroie-de-distribution-cassee/` | à vérifier | | |
+| `/turbo-hs/` | à vérifier | | |
+| `/guides/` | à vérifier | | |
+
+### Relevé hebdomadaire (lundi)
+
+| Date | Période | Clics | Affichages | Position moyenne | Pages indexées |
+|------|---------|-------|------------|------------------|----------------|
+| 2026-12-20 | 28/11 – 18/12 | 1 | 56 | 55,2 | 8 |
