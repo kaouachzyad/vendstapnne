@@ -42,7 +42,11 @@
 <h2>Vos droits</h2>
 <p>Vous pouvez demander l’accès, la rectification ou la suppression de vos données, ou vous opposer à leur traitement, en écrivant à <a href="mailto:servicerachat@vendstapanne.fr">servicerachat@vendstapanne.fr</a>. Vous pouvez aussi saisir la CNIL (cnil.fr).</p>
 <h2>Cookies</h2>
-<p>Le site ne dépose pas de cookie publicitaire ni de mesure d’audience à ce jour. Cette page sera mise à jour si cela change.</p>
+<p>Le site ne dépose aucun cookie publicitaire ni de mesure d’audience.</p>
+<h2>Mesure d’audience</h2>
+<p>Pour savoir combien de personnes consultent nos pages, nous utilisons GoatCounter, un outil de statistiques sans cookie. Il compte les pages vues, le site de provenance, le type de navigateur et d’appareil, le pays, ainsi que les clics sur le bouton d’appel et les formulaires envoyés. Le contenu du formulaire ne lui est jamais transmis. Ces statistiques servent uniquement à améliorer le site.</p>
+<p><button type="button" class="btn" id="stats-non">Refuser la mesure d’audience</button> <span id="stats-etat" role="status"></span></p>
+<script>(function(){var b=document.getElementById('stats-non'),t=document.getElementById('stats-etat');function lu(){try{return localStorage.getItem('skipgc')==='t';}catch(e){return false;}}function maj(){var n=lu();b.textContent=n?'Accepter la mesure d’audience':'Refuser la mesure d’audience';t.textContent=n?'Vos visites ne sont plus comptées sur cet appareil.':'';}b.addEventListener('click',function(){try{if(lu())localStorage.removeItem('skipgc');else localStorage.setItem('skipgc','t');maj();}catch(e){t.textContent='Votre navigateur bloque ce réglage.';}});maj();})();</script>
 </div></section></main>
 <div class="stickybar">
   <a class="sb-call" href="tel:+33758020599">Appeler</a>
@@ -57,5 +61,6 @@
     <div><a href="/mentions-legales/">Mentions légales</a> · <a href="/confidentialite/">Politique de confidentialité</a></div>
   </div>
 </footer>
+<script src="/assets/stats.js" defer></script>
 </body>
 </html>

@@ -268,7 +268,7 @@
           return backup(champs);
         });
     }).then(function(r){
-      if(okr(r)){if(shown)stDone(!!r.photosOk||!files.length,r.photosOk?'':'demande reçue sans les photos');else ok();}
+      if(okr(r)){if(window.vtpStat)window.vtpStat('formulaire-envoye');if(shown)stDone(!!r.photosOk||!files.length,r.photosOk?'':'demande reçue sans les photos');else ok();}
       else if(shown)stDone(false,r.message);else fail(r.message);
     }).catch(function(){if(shown)stDone(false,'');else fail('');});
   });
@@ -288,5 +288,6 @@
 })();
 </script>
 <script>(function(){var m={"moteur-hs":"/moteur-hs/","boite-hs":"/boite-de-vitesse-hs/","accidentee":"/voiture-accidentee/","sans-controle-technique":"/sans-controle-technique/","non-roulante":"/voiture-non-roulante/"},k=location.hash.slice(1);if(m[k])location.replace(m[k]);})();</script>
+<script src="/assets/stats.js" defer></script>
 </body>
 </html>
