@@ -128,15 +128,21 @@ Tenu par l'agent d'indexation (Search Console, navigateur intégré). **3 demand
 | `/1-2-tce-panne/` | Détectée, non indexée | 2026-12-20 | |
 | `/1-2-puretech-courroie/` | Inconnue de Google | 2026-12-20 | |
 | `/1-5-dci-coussinets/` | Détectée, non indexée | 2026-12-20 | |
-| `/1-6-hdi-turbo-injecteurs/` | à vérifier | | |
-| `/1-4-tsi-chaine-distribution/` | à vérifier | | |
-| `/1-6-thp-panne/` | à vérifier | | |
-| `/2-0-tdi-panne/` | à vérifier | | |
-| `/1-0-ecoboost-panne/` | à vérifier | | |
-| `/joint-de-culasse/` | à vérifier | | |
-| `/courroie-de-distribution-cassee/` | à vérifier | | |
-| `/turbo-hs/` | à vérifier | | |
-| `/guides/` | à vérifier | | |
+| `/1-6-hdi-turbo-injecteurs/` | Indexée | | 2026-12-26 |
+| `/1-4-tsi-chaine-distribution/` | Indexée | | 2026-12-26 |
+| `/1-6-thp-panne/` | Indexée | | 2026-12-26 |
+| `/2-0-tdi-panne/` | Indexée | | 2026-12-26 |
+| `/1-0-ecoboost-panne/` | Indexée | | 2026-12-26 |
+| `/joint-de-culasse/` | Indexée | | 2026-12-26 |
+| `/courroie-de-distribution-cassee/` | Indexée | | 2026-12-26 |
+| `/turbo-hs/` | Indexée | | 2026-12-26 |
+| `/guides/` | Indexée | | 2026-12-26 |
+| `/fap-bouche/` | Inconnue de Google | 2026-12-26 | |
+| `/adblue-panne/` | Inconnue de Google | 2026-12-26 | |
+| `/embrayage-hs/` | Inconnue de Google | 2026-12-26 | |
+| `/boite-automatique-hs/` | à vérifier | | |
+| `/voiture-fume-blanc/` | à vérifier | | |
+| `/voiture-ne-demarre-plus/` | à vérifier | | |
 
 ### Relevé hebdomadaire (lundi)
 
