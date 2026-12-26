@@ -120,6 +120,7 @@ Erreurs déjà commises et à ne plus refaire, et préférences du propriétaire
 - 2026-12-20 (décision du propriétaire) : VendsTaPanne ne doit être relié à aucun autre site ou marque du propriétaire : aucun lien, aucune mention, sur aucune page. En cas de doute sur un lien externe, ne pas le mettre et le signaler.
 - 2026-12-26 (décision du propriétaire, remplace la consigne technique du 10/12) : `/mentions-legales/` suit les mêmes mises à jour techniques que les autres pages (`?v=` du style, pied de page identique au gabarit). Son TEXTE reste intouchable.
 - 2026-12-26 (demande du propriétaire) : compteur de visites GoatCounter installé. Chaque page, nouvelle ou existante, doit contenir une seule fois, juste avant `</body>`, la ligne `<script data-goatcounter="https://vendstapanne.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>`. Le rédacteur la garde en copiant le gabarit ; le contrôleur vérifie sa présence et ne la signale pas comme un élément étranger.
+- 2026-12-26 (demande du propriétaire) : suivi des clics sur « Appeler » et des formulaires. La ligne `<script defer src="/assets/suivi.js"></script>` doit suivre celle de GoatCounter sur chaque page (une seule fois). Ne pas modifier `assets/suivi.js`.
 
 ## Suivi de l'indexation Google
 

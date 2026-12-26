@@ -268,9 +268,10 @@
           return backup(champs);
         });
     }).then(function(r){
+      if(window.suivi){if(okr(r))suivi('formulaire-envoye','Demande d’estimation envoyée');else suivi('formulaire-echec','Demande d’estimation non partie');}
       if(okr(r)){if(shown)stDone(!!r.photosOk||!files.length,r.photosOk?'':'demande reçue sans les photos');else ok();}
       else if(shown)stDone(false,r.message);else fail(r.message);
-    }).catch(function(){if(shown)stDone(false,'');else fail('');});
+    }).catch(function(){if(window.suivi)suivi('formulaire-echec','Demande d’estimation non partie');if(shown)stDone(false,'');else fail('');});
   });
   function ok(){
     f.style.display='none';
@@ -289,5 +290,6 @@
 </script>
 <script>(function(){var m={"moteur-hs":"/moteur-hs/","boite-hs":"/boite-de-vitesse-hs/","accidentee":"/voiture-accidentee/","sans-controle-technique":"/sans-controle-technique/","non-roulante":"/voiture-non-roulante/"},k=location.hash.slice(1);if(m[k])location.replace(m[k]);})();</script>
 <script data-goatcounter="https://vendstapanne.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script defer src="/assets/suivi.js"></script>
 </body>
 </html>
