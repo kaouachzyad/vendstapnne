@@ -132,9 +132,9 @@ Tenu par l'agent d'indexation (Search Console, navigateur intégré). **3 demand
 
 | Page | État constaté | Demande envoyée le | Indexée (constaté le) |
 |------|---------------|--------------------|-----------------------|
-| `/1-2-tce-panne/` | Détectée, non indexée | 2026-12-20 | |
-| `/1-2-puretech-courroie/` | Inconnue de Google | 2026-12-20 | |
-| `/1-5-dci-coussinets/` | Détectée, non indexée | 2026-12-20 | |
+| `/1-2-tce-panne/` | Indexée | 2026-12-20 | 2026-12-28 |
+| `/1-2-puretech-courroie/` | Indexée | 2026-12-20 | 2026-12-28 |
+| `/1-5-dci-coussinets/` | Indexée | 2026-12-20 | 2026-12-28 |
 | `/1-6-hdi-turbo-injecteurs/` | Indexée | | 2026-12-26 |
 | `/1-4-tsi-chaine-distribution/` | Indexée | | 2026-12-26 |
 | `/1-6-thp-panne/` | Indexée | | 2026-12-26 |
@@ -144,15 +144,18 @@ Tenu par l'agent d'indexation (Search Console, navigateur intégré). **3 demand
 | `/courroie-de-distribution-cassee/` | Indexée | | 2026-12-26 |
 | `/turbo-hs/` | Indexée | | 2026-12-26 |
 | `/guides/` | Indexée | | 2026-12-26 |
-| `/fap-bouche/` | Inconnue de Google | 2026-12-26 | |
-| `/adblue-panne/` | Inconnue de Google | 2026-12-26 | |
+| `/fap-bouche/` | Indexée | 2026-12-26 | 2026-12-28 |
+| `/adblue-panne/` | Indexée | 2026-12-26 | 2026-12-28 |
 | `/embrayage-hs/` | Inconnue de Google | 2026-12-26 | |
-| `/boite-automatique-hs/` | à vérifier | | |
-| `/voiture-fume-blanc/` | à vérifier | | |
-| `/voiture-ne-demarre-plus/` | à vérifier | | |
+| `/boite-automatique-hs/` | Inconnue de Google | 2026-12-28 | |
+| `/voiture-fume-blanc/` | Inconnue de Google | 2026-12-28 | |
+| `/voiture-ne-demarre-plus/` | Indexée | | 2026-12-28 |
+| `/voiture-surchauffe/` | Détectée, non indexée | 2026-12-28 | |
+| `/voiture-inondee/` | à vérifier | | |
 
 ### Relevé hebdomadaire (lundi)
 
 | Date | Période | Clics | Affichages | Position moyenne | Pages indexées |
 |------|---------|-------|------------|------------------|----------------|
 | 2026-12-20 | 28/11 – 18/12 | 1 | 56 | 55,2 | 8 |
+| 2026-12-28 | 28/11 – 26/12 | 1 | 139 | 36,3 | 20 (3 explorées, non indexées) |
