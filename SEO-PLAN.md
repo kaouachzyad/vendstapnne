@@ -154,6 +154,18 @@ Tenu par l'agent d'indexation (Search Console, navigateur intégré). **3 demand
 | `/voiture-surchauffe/` | Détectée, non indexée | 2026-12-28 | |
 | `/voiture-inondee/` | à vérifier | | |
 
+### Nouvelles explorations demandées (pages commerciales réécrites le 29/12)
+
+Ces demandes comptent dans la limite de 3 par jour du jour où elles ont été faites.
+
+| Page | État constaté | Nouvelle exploration demandée le |
+|------|---------------|----------------------------------|
+| `/voiture-accidentee/` | Indexée (ancienne version) | 2026-12-29 |
+| `/moteur-hs/` | Indexée (ancienne version) | 2026-12-29 |
+| `/sans-controle-technique/` | Indexée (ancienne version) | 2026-12-29 |
+| `/boite-de-vitesse-hs/` | Indexée (ancienne version) | |
+| `/voiture-non-roulante/` | Indexée (ancienne version) | |
+
 ### Relevé hebdomadaire (lundi)
 
 | Date | Période | Clics | Affichages | Position moyenne | Pages indexées |
