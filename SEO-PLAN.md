@@ -158,7 +158,9 @@ Tenu par l'agent d'indexation (Search Console, navigateur intégré). **3 demand
 | `/voiture-fume-blanc/` | Inconnue de Google | 2026-12-28 | |
 | `/voiture-ne-demarre-plus/` | Indexée | | 2026-12-28 |
 | `/voiture-surchauffe/` | Détectée, non indexée | 2026-12-28 | |
-| `/voiture-inondee/` | à vérifier | | |
+| `/voiture-inondee/` | Indexée | | 2026-12-30 |
+| `/contre-visite-controle-technique/` | Inconnue de Google | 2026-12-30 | |
+| `/vendre-voiture-zfe-crit-air/` | Inconnue de Google | 2026-12-30 | |
 
 ### Nouvelles explorations demandées (pages commerciales réécrites le 29/12)
 
@@ -169,7 +171,7 @@ Ces demandes comptent dans la limite de 3 par jour du jour où elles ont été f
 | `/voiture-accidentee/` | Indexée (ancienne version) | 2026-12-29 |
 | `/moteur-hs/` | Indexée (ancienne version) | 2026-12-29 |
 | `/sans-controle-technique/` | Indexée (ancienne version) | 2026-12-29 |
-| `/boite-de-vitesse-hs/` | Indexée (ancienne version) | |
+| `/boite-de-vitesse-hs/` | Indexée (ancienne version) | 2026-12-30 |
 | `/voiture-non-roulante/` | Indexée (ancienne version) | |
 
 ### Relevé hebdomadaire (lundi)
